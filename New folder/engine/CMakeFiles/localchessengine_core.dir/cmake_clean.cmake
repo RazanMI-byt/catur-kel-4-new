@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/localchessengine_core.dir/src/bench.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/bench.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/bitboard.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/bitboard.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/eval.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/eval.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/movegen.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/movegen.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/movepick.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/movepick.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/nnue.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/nnue.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/nnue_data.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/nnue_data.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/nnue_file.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/nnue_file.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/perft.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/perft.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/position.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/position.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/rules.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/rules.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/search.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/search.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/see.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/see.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/texel.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/texel.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/tt.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/tt.cpp.obj.d"
+  "CMakeFiles/localchessengine_core.dir/src/uci.cpp.obj"
+  "CMakeFiles/localchessengine_core.dir/src/uci.cpp.obj.d"
+  "liblocalchessengine_core.a"
+  "liblocalchessengine_core.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/localchessengine_core.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
