@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\localchessengine_gui.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\localchessengine_gui.dir/objects.a @CMakeFiles\localchessengine_gui.dir\objects1.rsp
+C:\msys64\ucrt64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\localchessengine_gui.dir/objects.a -Wl,--no-whole-archive -o localchessengine_gui.exe -Wl,--out-implib,liblocalchessengine_gui.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\localchessengine_gui.dir\linkLibs.rsp
