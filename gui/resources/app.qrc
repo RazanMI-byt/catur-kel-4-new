@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/app">
+        <file alias="icon.svg">app/icon.svg</file>
+        <file alias="tekstur-kayu.jpg">app/tekstur-kayu.jpg</file>
+    </qresource>
+</RCC>
